@@ -1,0 +1,217 @@
+/* ===== Layout chung ===== */
+body {
+    background: #f5f5f7;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+    font-family: sans-serif;
+}
+
+/* ===== Outer wrapper ===== */
+#outer {
+    width: 1200px;
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* ===== Start button ===== */
+#start-btn {
+    display: block;
+    margin: 0 auto 30px;
+    padding: 10px 24px;
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ===== Game Area ===== */
+#game-area {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 60px;
+    /* giống đề */
+    margin-bottom: 40px;
+}
+
+/* ===== Board panel ===== */
+#board-panel {
+    background: white;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== Board (4x4 grid) ===== */
+#board {
+    display: grid;
+    grid-template-columns: repeat(4, 120px);
+    gap: 18px;
+}
+
+/* ===== Tiles ===== */
+.tile {
+    width: 120px;
+    height: 120px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 22px;
+}
+
+/* Tile trống */
+.tile.empty {
+    background: black;
+    color: transparent;
+}
+
+/* ===== Sidebar ===== */
+#sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ===== Timer box ===== */
+#timer-box {
+    background: #d1fae5;
+    color: #059669;
+    padding: 16px;
+    border-radius: 12px;
+    font-weight: 700;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* ===== Guide box ===== */
+#guide-box {
+    background: white;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    font-size: 14px;
+    text-align: center;
+}
+
+#guide-box .guide-title {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.keys {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.keys .row {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+}
+
+.keys .row div {
+    border: 1px solid #d1d5db;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+/* ===== History panel ===== */
+#history-panel {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    margin-top: 20px;
+}
+
+#history-panel h3 {
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* ===== History table ===== */
+#history {
+    width: 100%;
+    font-size: 14px;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+#history th {
+    padding: 6px 0;
+    border-bottom: 1px solid #e5e7eb;
+    color: #4b5563;
+}
+
+#history td {
+    padding: 5px 0;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+/* ===== Pastel Colors theo đề ===== */
+.bg-green {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.bg-red {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.bg-blue {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.bg-purple {
+    background: #ede9fe;
+    color: #7c3aed;
+}
+
+.bg-pink {
+    background: #ffe4e6;
+    color: #db2777;
+}
+
+.bg-yellow {
+    background: #fef9c3;
+    color: #eab308;
+}
+
+.bg-indigo {
+    background: #e0e7ff;
+    color: #4f46e5;
+}
+
+.bg-gray {
+    background: #f3f4f6;
+    color: #6b7280;
+}
+
+.bg-emerald {
+    background: #d1fae5;
+    color: #059669;
+}
+
+.bg-amber {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.bg-lime {
+    background: #ecfccb;
+    color: #65a30d;
+}

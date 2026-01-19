@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sliding Puzzle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="outer">
+
+        <!-- Start button -->
+        <div id="top-center">
+            <button id="start-btn">Bắt đầu</button>
+        </div>
+
+        <!-- Game Area -->
+        <div id="game-area">
+
+            <!-- Board Panel -->
+            <div id="board-panel">
+                <div id="board"></div>
+            </div>
+
+            <!-- Sidebar -->
+            <div id="sidebar">
+
+                <div id="timer-box">
+                    <span>Đồng Hồ</span>
+                    <div id="timer">00:00</div>
+                </div>
+
+                <div id="guide-box">
+                    <span class="guide-title">Hướng Dẫn Di Chuyển</span>
+
+                    <div class="keys">
+                        <div class="row">
+                            <div>↑</div>
+                        </div>
+                        <div class="row">
+                            <div>←</div>
+                            <div>↓</div>
+                            <div>→</div>
+                        </div>
+                        <div class="row">
+                            <div>W</div>
+                        </div>
+                        <div class="row">
+                            <div>A</div>
+                            <div>S</div>
+                            <div>D</div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- History -->
+        <div id="history-panel">
+            <h3>Lịch Sử Lượt Chơi</h3>
+            <table id="history">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Bước đi</th>
+                        <th>Thời Gian</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <script src="game.js"></script>
+
+</body>
+
+</html>
